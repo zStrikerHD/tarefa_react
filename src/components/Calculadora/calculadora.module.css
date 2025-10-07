@@ -1,0 +1,98 @@
+/* Estilos para a Calculadora de IMC */
+
+.calculadoraContainer {
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, #eff6ff, #e0e7ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.calculadoraCard {
+    background: white;
+    border-radius: 1rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    padding: 2rem;
+    width: 100%;
+    max-width: 28rem;
+}
+
+.calculadoraTitulo {
+    font-size: 1.875rem;
+    font-weight: bold;
+    text-align: center;
+    color: #4f46e5;
+    margin-bottom: 2rem;
+}
+
+.calculadoraForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.formGrupo {
+    display: flex;
+    flex-direction: column;
+}
+
+.formLabel {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.formInput {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.2s;
+}
+
+.formInput:focus {
+    border-color: transparent;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.5);
+}
+
+.formInput::placeholder {
+    color: #9ca3af;
+}
+
+.btnCalcular {
+    width: 100%;
+    background-color: #4f46e5;
+    color: white;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    margin-top: 0.5rem;
+}
+
+.btnCalcular:hover {
+    background-color: #4338ca;
+    transform: scale(1.05);
+}
+
+.resultadoContainer {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: #eef2ff;
+    border-left: 4px solid #4f46e5;
+    border-radius: 0.5rem;
+}
+
+.resultadoTexto {
+    color: #1f2937;
+    font-weight: 500;
+    margin: 0;
+}
